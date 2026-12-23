@@ -1,34 +1,44 @@
 # Milan Stanojević
 
-### Frontend-focused Full-Stack Developer
+### Full-Stack & AI Product Engineer
 
-I build modern web applications that are thoughtfully designed, built to perform, and engineered with maintainability in mind.
+Full-Stack & AI Product Engineer with 4+ years of experience shipping customer-facing products and internal tooling end to end: 3.5 years at Paycor, a B2B HR and payroll SaaS platform, building React and TypeScript interfaces and C# / ASP.NET Core APIs, and independent full-stack and AI product development since February 2026.
 
-My primary focus is **React and TypeScript**, backed by full-stack experience with **.NET, Node.js, REST APIs and SQL**. I enjoy working on UI architecture, browser fundamentals, reusable systems and product features that hold up beyond the first release.
+I build LLM-powered products with the Anthropic API (Claude), from streaming AI assistants to multi-stage AI content workflows, backed by automated testing and CI/CD.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white)](https://www.milan-stanojevic.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/milan-stanojevic-rs)
-[![Email](https://img.shields.io/badge/Email-444444?style=flat-square)](mailto:milan@milan-stanojevic.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white)](https://www.milan-stanojevic.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/milan-stanojevic-rs) [![Email](https://img.shields.io/badge/Email-444444?style=flat-square)](mailto:milan@milan-stanojevic.com) [![CV](https://img.shields.io/badge/CV-PDF-8B1E3F?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://www.milan-stanojevic.com/Milan_Stanojevic_CV.pdf)
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Anthropic Claude](https://img.shields.io/badge/Anthropic_API_(Claude)-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 ---
 
 ## Selected Work
 
+### [Recept Studio](https://github.com/milan-stanojevic-rs/gymbeam-recept)
+
+AI content workflow built as a Next.js, React 19 and TypeScript web application and CLI with PostgreSQL. It turns a short brand brief into three Instagram posts (a carousel, an image and a reel), with Anthropic and image/video API integrations. Each pipeline phase is persisted, so workflows can resume from any stage. Demo for GymBeam Hrvatska.
+
+**Next.js · React 19 · TypeScript · PostgreSQL · Anthropic API (Claude) · Image/Video APIs**
+
 ### [Fluxo](https://github.com/milan-stanojevic-rs/fluxo)
 
-Full-stack personal finance application with AI-powered insights, designed around real product flows and scalable application architecture.
+AI-powered personal finance platform for tracking transactions, budgets and savings goals, with a Claude AI assistant that streams personalized insights from the user's own financial data via Server-Sent Events. Full-stack TypeScript monorepo with a Fastify and Prisma API on PostgreSQL.
 
-**React 19 · TypeScript · Redux Toolkit · Node.js · AI integrations**
+**React 19 · TypeScript · Redux Toolkit · Fastify · Prisma · PostgreSQL · Claude AI**
+
+[Live demo](https://fluxo-milan.vercel.app)
 
 ### [PeopleOps Admin Portal](https://github.com/milan-stanojevic-rs/peopleops-admin-portal)
 
-Enterprise-style People Operations dashboard focused on reusable UI architecture, accessibility, testing and maintainable frontend development.
+Enterprise-style People Operations dashboard focused on reusable UI architecture, accessibility and testing, with Vitest, React Testing Library, Playwright and a GitHub Actions CI pipeline.
 
 **React 19 · TypeScript · Vite · Vitest · Playwright**
 
+[Live demo](https://peopleops-admin-portal.vercel.app)
+
 ### [Employee Management](https://github.com/milan-stanojevic-rs/employee-management-app)
 
-Full-stack employee management application with validation, API flows and native browser screen sharing and recording.
+Full-stack employee management application with an Express and SQLite API, Zod validation and native browser screen sharing and recording.
 
 **React · TypeScript · Express · SQLite · MediaRecorder API**
 
@@ -36,20 +46,23 @@ Full-stack employee management application with validation, API flows and native
 
 ## Core Stack
 
+**AI & LLM**  
+AI & LLM Workflows · Anthropic API (Claude) · LLM-Powered Products · Streaming AI (Server-Sent Events) · Multi-Stage Resumable AI Pipelines · Image/Video API Integrations
+
 **Frontend**  
-React · TypeScript · JavaScript · Vite · React Router · Tailwind CSS · SCSS
+React · Next.js · TypeScript · JavaScript · Vite · React Router · Tailwind CSS · SCSS · Material UI · Redux Toolkit
+
+**Backend**  
+Node.js (Fastify, Express) · C# · ASP.NET Core · Prisma · REST APIs · GraphQL · PostgreSQL · SQL Server
 
 **Testing**  
 Vitest · Jest · React Testing Library · Playwright
 
-**Backend**  
-ASP.NET Core · C# · Node.js · Express · REST APIs · EF Core · SQL
-
-**Engineering**  
-UI Architecture · Accessibility · Browser APIs · Performance · CI/CD
+**CI/CD & Tooling**  
+GitHub Actions · TeamCity · Octopus Deploy · Azure DevOps · Docker · Git
 
 ---
 
 Based in **Belgrade, Serbia**.
 
-Open to **frontend-focused and full-stack opportunities**.
+Open to **full-stack and AI product engineering opportunities**.

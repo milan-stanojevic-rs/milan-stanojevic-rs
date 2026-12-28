@@ -14,11 +14,13 @@ I build LLM-powered products with the Anthropic API (Claude), from streaming AI 
 
 ## Selected Work
 
-### [Recept Studio](https://github.com/milan-stanojevic-rs/gymbeam-recept)
+### [StudioOps Copilot](https://github.com/milan-stanojevic-rs/studioops-copilot)
 
-AI content workflow built as a Next.js, React 19 and TypeScript web application and CLI with PostgreSQL. It turns a short brand brief into three Instagram posts (a carousel, an image and a reel), with Anthropic and image/video API integrations. Each pipeline phase is persisted, so workflows can resume from any stage. Demo for GymBeam Hrvatska.
+Full-stack TypeScript and AI release readiness platform that turns unstructured launch briefs into validated tasks, evaluates deterministic readiness checks with explicit approval gates, and streams context-aware Copilot recommendations over SSE. Built with React 19, Fastify, PostgreSQL, Prisma 7, Zod 4, and the Anthropic Claude SDK (live Claude + deterministic DEMO mode), packaged with Docker, 73 automated unit and PostgreSQL integration tests in GitHub Actions CI, and deployed on Railway.
 
-**Next.js · React 19 · TypeScript · PostgreSQL · Anthropic API (Claude) · Image/Video APIs**
+**TypeScript · React 19 · Fastify · PostgreSQL · Prisma · Anthropic SDK · Docker · Railway**
+
+[Live demo](https://studioops-copilot-production.up.railway.app)
 
 ### [Fluxo](https://github.com/milan-stanojevic-rs/fluxo)
 
@@ -27,6 +29,12 @@ AI-powered personal finance platform for tracking transactions, budgets and savi
 **React 19 · TypeScript · Redux Toolkit · Fastify · Prisma · PostgreSQL · Claude AI**
 
 [Live demo](https://fluxo-milan.vercel.app)
+
+### [Recept Studio](https://github.com/milan-stanojevic-rs/gymbeam-recept)
+
+AI content workflow built as a Next.js, React 19 and TypeScript web application and CLI with PostgreSQL. It turns a short brand brief into three Instagram posts (a carousel, an image and a reel), with Anthropic and image/video API integrations. Each pipeline phase is persisted, so workflows can resume from any stage. Demo for GymBeam Hrvatska.
+
+**Next.js · React 19 · TypeScript · PostgreSQL · Anthropic API (Claude) · Image/Video APIs**
 
 ### [PeopleOps Admin Portal](https://github.com/milan-stanojevic-rs/peopleops-admin-portal)
 
@@ -59,7 +67,7 @@ Node.js (Fastify, Express) · C# · ASP.NET Core · Prisma · REST APIs · Graph
 Vitest · Jest · React Testing Library · Playwright
 
 **CI/CD & Tooling**  
-GitHub Actions · TeamCity · Octopus Deploy · Azure DevOps · Docker · Git
+GitHub Actions · TeamCity · Octopus Deploy · Azure DevOps · Docker · Railway · Git
 
 ---
 
